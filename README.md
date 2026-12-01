@@ -120,11 +120,11 @@ Before each class meeting, each student should prepare **two questions** based o
 |  |  |  | Thackston | <a href="https://uk.instructure.com/courses/2200247/modules/items/29706533" target="_blank">Hudson 1994</a> |
 |  |  |  |  | <a href="https://uk.instructure.com/courses/2200247/modules/items/29706532" target="_blank">Smith &amp; Eyre-Walker 2002</a> |
 |  |  |  |  |  |
-| 14 | Dec 01 | Recent assessments of the neutral theory | Thackston | <a href="" target="_blank">Kern and Hahn 2018</a> |
-|  |  |  | Zakeri | <a href="" target="_blank">Jensen et al 2019</a> |
+| 14 | Dec 01 | Recent assessments of the neutral theory | Thackston | <a href="https://uk.instructure.com/courses/2200247/modules/items/29723993" target="_blank">Kern and Hahn 2018</a> |
+|  |  |  | Zakeri | <a href="https://uk.instructure.com/courses/2200247/modules/items/29723992" target="_blank">Jensen et al 2019</a> |
 |  |  |  |  |  |
-| 15 | Dec 08 | Natural selection and society | Fowler | <a href="" target="_blank">Bird 2021</a> |
-|  |  |  | Wang | <a href="" target="_blank">Branch et al. 2022</a> |
+| 15 | Dec 08 | Natural selection and society | Fowler | <a href="https://uk.instructure.com/courses/2200247/modules/items/29741116" target="_blank">Bird 2021</a> |
+|  |  |  | Wang | <a href="https://uk.instructure.com/courses/2200247/modules/items/29741117" target="_blank">Branch et al. 2022</a> |
 
 # Course policies
 

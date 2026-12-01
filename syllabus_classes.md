@@ -48,8 +48,8 @@
 |      |        |                                                        | Thackston          | [Hudson 1994](https://uk.instructure.com/courses/2200247/modules/items/29706533){target="_blank"}              |
 |      |        |                                                        |                    | [Smith & Eyre-Walker 2002](https://uk.instructure.com/courses/2200247/modules/items/29706532){target="_blank"} |
 |      |        |                                                        |                    |                                                                                                                |
-| 14   | Dec 01 | Recent assessments of the neutral theory               | Thackston          | [Kern and Hahn 2018](){target="_blank"}                                                                        |
-|      |        |                                                        | Zakeri             | [Jensen et al 2019](){target="_blank"}                                                                         |
+| 14   | Dec 01 | Recent assessments of the neutral theory               | Thackston          | [Kern and Hahn 2018](https://uk.instructure.com/courses/2200247/modules/items/29723993){target="_blank"}       |
+|      |        |                                                        | Zakeri             | [Jensen et al 2019](https://uk.instructure.com/courses/2200247/modules/items/29723992){target="_blank"}        |
 |      |        |                                                        |                    |                                                                                                                |
-| 15   | Dec 08 | Natural selection and society                          | Fowler             | [Bird 2021](){target="_blank"}                                                                                 |
-|      |        |                                                        | Wang               | [Branch et al. 2022](){target="_blank"}                                                                        |
+| 15   | Dec 08 | Natural selection and society                          | Fowler             | [Bird 2021](https://uk.instructure.com/courses/2200247/modules/items/29741116){target="_blank"}                |
+|      |        |                                                        | Wang               | [Branch et al. 2022](https://uk.instructure.com/courses/2200247/modules/items/29741117){target="_blank"}       |
